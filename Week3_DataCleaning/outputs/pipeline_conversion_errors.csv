@@ -1,0 +1,16 @@
+dataset,column,conversion_errors
+products,loves_count,0
+products,rating,0
+products,reviews,0
+products,price_usd,0
+products,value_price_usd,0
+products,sale_price_usd,0
+products,child_count,0
+products,child_max_price,0
+products,child_min_price,0
+reviews,helpfulness,0
+reviews,price_usd,0
+reviews,rating,0
+reviews,total_feedback_count,0
+reviews,total_neg_feedback_count,0
+reviews,total_pos_feedback_count,0

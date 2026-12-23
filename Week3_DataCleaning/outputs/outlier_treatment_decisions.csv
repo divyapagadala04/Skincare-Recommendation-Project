@@ -1,0 +1,5 @@
+column,Q1,Q3,IQR,lower_limit,upper_limit,outlier_count,outlier_percentage,treatment_decision
+price_usd,25.0,58.0,33.0,-24.5,107.5,845,9.948198728514246,Preserve legitimate premium products. Flag extreme prices for investigation.
+rating,3.981725,4.530525,0.5488,3.158525,5.353725,339,4.126095423563778,Preserve all valid ratings between 1 and 5. Low ratings represent genuine customer feedback.
+reviews,26.0,418.0,392.0,-562.0,1006.0,913,11.112463485881207,Preserve high review counts because they may represent popular products.
+loves_count,3758.0,26841.25,23083.25,-30866.875,61466.125,951,11.19613845067106,Preserve high values because they indicate customer interest and product popularity.
