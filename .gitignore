@@ -7,3 +7,5 @@ venv/
 
 # Raw and processed datasets
 data/*.csv
+# Large generated Week 4 dataset
+Week4_EDA_FeatureEngineering/outputs/reviews_feature_engineered.csv

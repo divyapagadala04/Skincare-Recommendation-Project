@@ -1,0 +1,70 @@
+WEEK 4 - EDA FINDINGS SUMMARY
+=======================================================
+
+Product dataset shape: (8494, 38)
+Review dataset shape: (1094411, 5)
+
+PRODUCT PRICE BY CATEGORY
+                   mean  median  count
+primary_category                      
+fragrance         87.26    80.0   1432
+skincare          60.51    44.0   2420
+gifts             50.00    50.0      4
+hair              42.79    32.0   1464
+bath & body       42.23    38.0    405
+men               33.20    30.0     60
+makeup            32.76    29.0   2369
+tools & brushes   31.92    19.5     52
+mini size         21.40    18.0    288
+
+PRODUCT RATING BY CATEGORY
+                   mean  count
+primary_category              
+gifts             4.563      4
+men               4.505     59
+tools & brushes   4.271     50
+fragrance         4.231   1339
+skincare          4.229   2351
+hair              4.201   1416
+bath & body       4.195    395
+makeup            4.147   2328
+mini size         4.006    274
+
+SKIN TYPE RATING SUMMARY
+              count   mean  median    std
+skin_type                                
+combination  544513  4.309     5.0  1.131
+dry          185937  4.291     5.0  1.161
+normal       131910  4.282     5.0  1.169
+oily         120494  4.271     5.0  1.171
+unknown      111557  4.313     5.0  1.172
+
+PRODUCT CORRELATION MATRIX
+             price_usd    rating   reviews  loves_count  child_count
+price_usd     1.000000  0.056738 -0.055304    -0.089607    -0.051893
+rating        0.056738  1.000000  0.069801     0.041797     0.003946
+reviews      -0.055304  0.069801  1.000000     0.683786     0.286604
+loves_count  -0.089607  0.041797  0.683786     1.000000     0.408203
+child_count  -0.051893  0.003946  0.286604     0.408203     1.000000
+
+REVIEW SENTIMENT COUNTS
+review_sentiment_category
+Positive    898340
+Negative    114255
+Neutral      81816
+
+STATISTICAL FINDINGS
+Pearson price-rating correlation: 0.0567
+Spearman popularity-rating correlation: -0.0515
+ANOVA eta-squared: 0.000154
+Chi-square Cramer's V: 0.013421
+
+LIMITATIONS
+- Rating-based sentiment is not NLP sentiment analysis.
+- Statistical associations do not establish causation.
+- Repeated reviews may violate independence assumptions.
+- Small product categories require cautious interpretation.
+- Customer activity calculated over the complete dataset may introduce temporal leakage in prediction.
+
+VISUALIZATION CHECK
+All 11 expected visualizations are available.

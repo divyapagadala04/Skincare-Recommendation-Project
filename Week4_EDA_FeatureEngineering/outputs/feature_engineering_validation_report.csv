@@ -1,0 +1,14 @@
+Validation Check,Status,Details
+Product row count,PASS,"Original: 8494, Engineered: 8494"
+Product ID preservation,PASS,"Original unique IDs: 8494, Engineered unique IDs: 8494"
+Product feature existence,PASS,Missing features: []
+Product duplicate records,PASS,Duplicate rows: 0
+Price category values,PASS,"Found categories: {'Mid-range', 'Premium', 'Budget'}"
+Popularity category values,PASS,"Found categories: {'High', 'Low', 'Medium'}"
+Rating category values,PASS,"Found categories: {'Average', 'Low', 'High'}"
+product_popularity_score validation,PASS,"Invalid values: 0, Negative values: 0"
+price_per_review validation,PASS,"Invalid values: 0, Negative values: 0"
+Review row count,PASS,"Original: 1094411, Engineered: 1094411"
+Review length validity,PASS,"Invalid: 0, Negative: 0"
+Customer activity validity,PASS,"Invalid: 0, Negative: 0"
+Sentiment category validity,PASS,"Found categories: {'Negative', 'Neutral', 'Positive'}"
